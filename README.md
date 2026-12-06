@@ -1,6 +1,7 @@
 # Tabaq: lunch without the queue
 
 **Live demo:** https://yernurkussain-source.github.io/tabaq/
+Figma: https://www.figma.com/design/4CE6KZ1mcVsMwNNaZpaVTh
 
 Design-to-code implementation for the UI/UX final project (group SE-2301).
 Team: **Kussain Yernur** (UX research) and **Zhanassyl Zhakyp** (UI design).
